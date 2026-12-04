@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>US Immigration Bonds | Hybrid Hiring Blueprint | Virtrify</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+  body { margin: 0; font-family: 'Inter', Arial, sans-serif; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  .stagefit { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: #0B1120; overflow: hidden; }
+  .frame { width: 1440px; height: 900px; background: #F5F3F1; display: flex; flex-direction: column; position: relative; overflow: hidden; flex: 0 0 auto; transform-origin: center center; }
+  .topbar { display: flex; align-items: center; justify-content: space-between; padding: 14px 32px; background: #0F1729; flex: 0 0 auto; }
+  .brand { color: #F5F3F1; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 14px; letter-spacing: 0.04em; }
+  .brand span { color: #F36A1D; }
+  .groupnav { display: flex; gap: 4px; }
+  .groupbtn { background: transparent; border: none; color: #94A3B8; font-family: 'Inter', sans-serif; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 6px; cursor: pointer; }
+  .groupbtn.active { background: #F36A1D; color: #fff; }
+  .counter { color: #94A3B8; font-size: 12px; font-weight: 600; min-width: 110px; text-align: right; }
+  .progress { height: 4px; background: #E2E8F0; flex: 0 0 auto; }
+  .progressfill { height: 4px; background: #F36A1D; transition: width .3s; }
+  .stage { flex: 1 1 auto; position: relative; overflow: hidden; }
+  .thought { position: absolute; inset: 0; padding: 44px 96px 52px; overflow: hidden; animation: slidein .4s ease; }
+  @keyframes slidein { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: none; } }
+  .stage.scroll { overflow-y: auto; }
+  .stage.scroll .thought { position: relative; inset: auto; height: 860px; border-bottom: 1px solid #E2E8F0; animation: none; }
+  .dark { background: #0F1729; color: #F5F3F1; }
+  h1.disp { font-family: 'Montserrat', sans-serif; font-weight: 800; color: #0F1729; font-size: 40px; margin: 0 0 8px 0; line-height: 1.12; letter-spacing: -0.01em; }
+  .dark h1.disp, .dark h2.disp, .dark h3.disp { color: #F5F3F1; }
+  h2.disp { font-family: 'Montserrat', sans-serif; font-weight: 700; color: #0F1729; font-size: 26px; margin: 0 0 18px 0; }
+  h3.disp { font-family: 'Montserrat', sans-serif; font-weight: 700; color: #0F1729; font-size: 17px; margin: 0 0 8px 0; line-height: 1.3; }
+  .eyebrow { color: #C2500F; font-weight: 700; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 10px; }
+  .dark .eyebrow { color: #F79256; }
+  .body-text { color: #334155; font-size: 16px; line-height: 1.55; }
+  .dark .body-text { color: #CBD5E1; }
+  .card { background: #fff; border: 1px solid #E2E8F0; border-radius: 12px; padding: 22px; box-shadow: 0 4px 20px rgba(243,106,29,0.06); }
+  .dark .card { background: #1C2638; border-color: #263248; box-shadow: none; }
+  .card.navy { background: #0F1729; border-color: #0F1729; color: #fff; }
+  .card.navy h3.disp { color: #fff; } .card.navy .body-text { color: #CBD5E1; }
+  .pill { display: inline-block; background: #F36A1D; color: #fff; font-weight: 700; font-size: 12px; padding: 5px 12px; border-radius: 100px; margin: 4px 6px 4px 0; }
+  .list-clean { margin: 0; padding: 0; list-style: none; }
+  .list-clean li { padding: 7px 0 7px 22px; position: relative; color: #334155; font-size: 14.5px; line-height: 1.45; border-bottom: 1px solid #ECEAE5; }
+  .list-clean li:last-child { border-bottom: none; }
+  .list-clean li::before { content: '—'; position: absolute; left: 0; color: #F36A1D; font-weight: 700; }
+  .dark .list-clean li, .card.navy .list-clean li { color: #CBD5E1; border-color: #263248; }
+  .list-clean li b { color: #0F1729; }
+  .orgwrap { display: flex; flex-direction: column; align-items: center; margin-top: 26px; }
+  .orgnode { background: #0F1729; color: #fff; border-radius: 8px; padding: 12px 20px; font-weight: 700; font-size: 14px; text-align: center; min-width: 200px; max-width: 330px; }
+  .orgnode.sub { background: #fff; color: #0F1729; border: 2px solid #0F1729; font-weight: 600; }
+  .orgnode.ghost { background: #fff; color: #64748B; border: 2px dashed #94A3B8; font-weight: 600; }
+  .orgnode small { display: block; font-weight: 400; font-size: 12px; margin-top: 3px; opacity: .9; }
+  .orgline-v { width: 2px; height: 22px; background: #94A3B8; }
+  .orgrow { display: flex; gap: 70px; position: relative; padding-top: 22px; align-items: flex-start; }
+  .orgrow .orgcol { display: flex; flex-direction: column; align-items: center; position: relative; }
+  .orgrow .orgcol::before { content: ''; position: absolute; top: -22px; left: 50%; width: 2px; height: 22px; background: #94A3B8; }
+  .orgrow .orgcol::after { content: ''; position: absolute; top: -22px; left: -35px; right: -35px; height: 2px; background: #94A3B8; }
+  .orgrow .orgcol:first-child::after { left: 50%; } .orgrow .orgcol:last-child::after { right: 50%; }
+  .table-clean { width: 100%; border-collapse: collapse; }
+  .table-clean th { text-align: left; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; color: #fff; background: #0F1729; padding: 9px 14px; }
+  .table-clean td { padding: 9px 14px; border-bottom: 1px solid #E2E8F0; font-size: 13.5px; color: #0F1729; vertical-align: top; background: #fff; line-height: 1.4; }
+  .badge { display: inline-block; padding: 4px 10px; border-radius: 100px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; white-space: nowrap; }
+  .badge.Missing { background: #FDE8E0; color: #B5460B; }
+  .badge.Half-built { background: #FDF0DD; color: #8A5A00; }
+  .badge.Standing { background: #E3F2E6; color: #1E7A34; }
+  .tabbar { display: flex; gap: 4px; border-bottom: 2px solid #E2E8F0; margin-bottom: 16px; flex-wrap: wrap; }
+  .tabbtn { background: transparent; border: none; padding: 9px 14px; font-weight: 700; font-size: 13px; color: #64748B; cursor: pointer; border-bottom: 3px solid transparent; margin-bottom: -2px; font-family: 'Inter', sans-serif; }
+  .tabbtn.active { color: #F36A1D; border-bottom: 3px solid #F36A1D; }
+  .seatbtn { background: #fff; border: 1px solid #E2E8F0; border-radius: 8px; padding: 8px 14px; font-weight: 700; font-size: 13px; color: #334155; cursor: pointer; font-family: 'Inter', sans-serif; }
+  .seatbtn.active { background: #F36A1D; color: #fff; border-color: #F36A1D; }
+  .navbtn { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 100px; background: #fff; border: 1px solid #E2E8F0; color: #0F1729; font-size: 22px; cursor: pointer; box-shadow: 0 2px 10px rgba(0,0,0,0.08); z-index: 5; }
+  .navbtn:disabled { opacity: .3; cursor: default; }
+  .navbtn.left { left: 22px; } .navbtn.right { right: 22px; }
+  .bottombar { position: absolute; bottom: 12px; right: 32px; z-index: 5; }
+  .footlabel { position: absolute; bottom: 18px; left: 32px; z-index: 5; font-size: 11.5px; color: #94A3B8; }
+  .togglebtn { background: #0F1729; color: #fff; border: none; border-radius: 100px; padding: 8px 16px; font-size: 12px; font-weight: 700; cursor: pointer; font-family: 'Inter', sans-serif; }
+  .togglebtn.orange { background: #F36A1D; }
+  .ladderrow { display: flex; align-items: flex-end; gap: 16px; margin-top: 26px; }
+  .ladderstep { background: linear-gradient(180deg,#F79256,#F36A1D); border-radius: 10px 10px 0 0; flex: 1; display: flex; flex-direction: column; justify-content: flex-end; padding: 14px; color: #fff; }
+  .ladderstep:first-child { background: linear-gradient(180deg,#334155,#0F1729); }
+  .seatcard { background: #0F1729; color: #fff; border-radius: 14px; padding: 24px 28px; }
+  .modal-overlay { position: absolute; inset: 0; background: rgba(15,23,41,0.6); display: flex; align-items: center; justify-content: center; z-index: 20; }
+  .modal { background: #fff; width: 920px; max-height: 820px; overflow-y: auto; border-radius: 12px; padding: 34px 40px; }
+  .closebtn { float: right; background: #ECEAE5; border: none; border-radius: 100px; width: 32px; height: 32px; font-size: 16px; cursor: pointer; }
+  .grid2 { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 22px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px; }
+  .grid4 { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 16px; }
+  .grid5 { display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: 14px; }
+  .smallcaps { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: #64748B; }
+  .deptbox { border: 1px solid #E2E8F0; border-radius: 10px; padding: 14px; background: #fff; }
+  .deptitem { padding: 7px 10px; border-radius: 6px; font-size: 12.5px; font-weight: 600; margin-bottom: 6px; line-height: 1.3; }
+  .deptitem.solid { background: #0F1729; color: #fff; }
+  .deptitem.dashed { background: #fff; border: 2px dashed #94A3B8; color: #64748B; }
+  .quote { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 20px; line-height: 1.35; color: #0F1729; border-left: 5px solid #F36A1D; padding: 4px 0 4px 20px; }
+  .quote small { display:block; font-family: 'Inter', sans-serif; font-weight: 600; font-size: 13px; color: #64748B; margin-top: 8px; }
+  .strip { margin-top: 18px; padding: 14px 22px; border-radius: 12px; background: #0F1729; color: #fff; font-size: 15px; line-height: 1.45; font-weight: 600; }
+  .trust { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+  .trust span { border: 1px solid #E2E8F0; background: #fff; border-radius: 100px; padding: 7px 14px; font-size: 12.5px; font-weight: 700; color: #0F1729; }
+  .rule { width: 96px; height: 7px; background: #F36A1D; margin: 0 auto 30px; }
+  .note { font-size: 12px; font-style: italic; color: #64748B; margin-top: 10px; line-height: 1.45; }
+  .dark .note { color: #94A3B8; }
+  .stepnum { width: 34px; height: 34px; border-radius: 100px; background: #F36A1D; color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; font-family: 'Montserrat', sans-serif; margin-bottom: 10px; }
+  body.pdf .stagefit { position: static; background: #F5F3F1; width: 1440px; height: 900px; }
+  body.pdf .frame { transform: none !important; }
+  body.pdf .navbtn, body.pdf .bottombar { display: none; }
+  body.pdf .thought { animation: none; }
+  @page { size: 1440px 900px; margin: 0; }
+</style>
+</head>
+<body>
+<div class="stagefit" id="stagefit">
+<div class="frame" id="frame">
+  <div class="topbar">
+    <div class="brand">VIRTRIFY <span>·</span> HYBRID HIRING BLUEPRINT <span>·</span> US IMMIGRATION BONDS</div>
+    <div class="groupnav" id="groupnav"></div>
+    <div class="counter" id="counter"></div>
+  </div>
+  <div class="progress"><div class="progressfill" id="progressfill"></div></div>
+  <div class="stage" id="stage"></div>
+  <button class="navbtn left" id="prevbtn" aria-label="Previous">‹</button>
+  <button class="navbtn right" id="nextbtn" aria-label="Next">›</button>
+  <div class="footlabel" id="footlabel">Virtrify · Hybrid Hiring Blueprint · US Immigration Bonds · December 4, 2026</div>
+  <div class="bottombar"><button class="togglebtn" id="togglebtn">View as full page</button></div>
+  <div id="modalroot"></div>
+</div>
+</div>
+<script>
+/* ============ DATA: US IMMIGRATION BONDS ============ */
+var CONTEXT_POINTS = [
+  "US Immigration Bonds & Insurance Services, Inc. has posted immigration bonds nationwide from Fort Lauderdale for over a decade: 24/7, fully bilingual in English and Spanish.",
+  "The books are behind. Taxes are a big part of this seat.",
+  "Monthly collateral payments and the daily bond postings run through the same bank account but are reported separately today. Once the accounts are reconciled and balanced, they go to the accountant, who handles the rest.",
+  "The goal: a weekly reconciliation, so by the end of each week all payments are recorded and the books are done.",
+  "Payments coming in are accounted for but not yet entered in QuickBooks, and there’s no system today to track payments that are due and unpaid, including collateral. The seat sets up and maintains that tracking: who owes what, what’s due, and what’s late.",
+  "The current accounting system (QuickBooks and the related setup) needs updating. A likely task is updating it or moving to a new one.",
+  "Reporting: at first, the bookkeeper reports to Margie every two days, with a lot of shadowing of Margie early on. The seat reports to Margie and Rick; Margie day to day."
+];
+
+var SHIFT_ROWS = [
+  { from: "Books that are behind", to: "A weekly reconciliation, and books caught up so they are tax-ready" },
+  { from: "No system to track payments that are due and unpaid, including collateral", to: "Every payment due tracked: who owes what, when it’s due, and what’s late" },
+  { from: "Payments received but not entered in QuickBooks", to: "Data entry caught up, and reconciled, balanced accounts handed to the accountant. The accountant handles the rest." }
+];
+
+var LADDER = [
+  { label: "Today", caption: "The books are behind. Payments that are due and unpaid aren’t tracked.", h: 80 },
+  { label: "Next", caption: "A weekly reconciliation, and tracking of payments due and unpaid, including collateral.", h: 130 },
+  { label: "Then", caption: "Books caught up and tax-ready. Records organized so the accountant can finalize the tax filings. Accounting system updated.", h: 180 },
+  { label: "Beyond", caption: "Books that stay current and tax-ready every week, so the delay doesn’t recur.", h: 230 }
+];
+
+var GAP_ROWS = [
+  { component: "Bookkeeping SOPs", pillar: "SOPs & Process Library", grade: "Half-built", note: "Margie built the original bookkeeping and accounting framework. It isn’t written down yet as SOPs the seat can run." },
+  { component: "Escalation map", pillar: "SOPs & Process Library", grade: "Half-built", note: "The seat reports to Margie and Rick, with Margie day to day. What the seat decides alone isn’t written down." },
+  { component: "Training home and role courses", pillar: "The Academy", grade: "Missing", note: "No training home today. Early on, the seat learns by shadowing Margie." },
+  { component: "Accounting system (QuickBooks and related setup)", pillar: "Tools & Workspace", grade: "Half-built", note: "Margie said the current accounting system needs updating. Update it or move to a new one." },
+  { component: "Payment and collateral tracking", pillar: "Tools & Workspace", grade: "Missing", note: "Payments coming in are accounted for; payments that are due and unpaid have no tracking system today." },
+  { component: "Weekly reconciliation cadence", pillar: "Cadence & Scorecard", grade: "Missing", note: "There’s no weekly rhythm today that closes the books by the end of each week." },
+  { component: "Backlog of accounts", pillar: "Cadence & Scorecard", grade: "Missing", note: "The books are behind." },
+  { component: "Reporting rhythm with Margie", pillar: "Cadence & Scorecard", grade: "Half-built", note: "Planned: the bookkeeper reports to Margie every two days at first, with heavy shadowing early on." },
+  { component: "KPI scorecard", pillar: "Cadence & Scorecard", grade: "Missing", note: "No KPIs in place today for the seat." },
+  { component: "Account ownership and access setup", pillar: "Access & Security", grade: "Missing", note: "Not covered yet: who holds admin on the accounting system and bank access, and how access is granted and removed." },
+  { component: "Tax-ready books and accountant handoff", pillar: "Cadence & Scorecard", grade: "Missing", note: "The books are behind. Reconciled, balanced accounts go to the accountant, who handles the rest." },
+  { component: "Company AI environment", pillar: "AI Virtual Team Management System", grade: "Missing", note: "Not discussed. Part of the AI / Operating Layer build, a next-phase seed and not today’s decision." }
+];
+
+function pillarStatus(name) {
+  var rows = GAP_ROWS.filter(function(r){ return r.pillar === name; });
+  if (rows.some(function(r){ return r.grade === "Missing"; })) return "Missing";
+  if (rows.some(function(r){ return r.grade === "Half-built"; })) return "Half-built";
+  return "Standing";
+}
+
+var PILLARS = [
+  { name: "SOPs & Process Library", story: "Every repeatable task written down once, in plain language, so it survives a vacation, a busy week or a change of hands.", forYou: "Margie’s framework becomes the first SOP. Each part of the seat (weekly reconciliation, backlog cleanup, payment and collateral tracking, tax-ready books and the accountant handoff, the accounting-system update) gets its own SOP, written with Margie and approved by Margie.", build: ["SOP library structure and templates in the folder system you already use", "A role SOP for the seat, drafted with Margie and approved by Margie, including the accountant handoff and tax-deadline tracking", "An escalation map: what the seat decides alone, what goes to Margie, what goes to Rick, what goes to the accountant"] },
+  { name: "The Academy", story: "Company, industry and role courses, installed and tracked, so training doesn’t depend on one person’s calendar.", forYou: "three courses for the seat, so Margie isn’t the only training channel, and the next hire into bookkeeping starts from the same book.", build: ["Course 1 US Immigration Bonds, Course 2 immigration bonds and surety, Course 3 the role", "The 30/60/90 plan installed and tracked", "Built once, reused for every hire after the first"] },
+  { name: "AI Virtual Team Management System", story: "One company-owned AI environment loaded with your context, documents and standards, that the whole team runs on.", forYou: "not discussed yet. It’s part of the AI / Operating Layer build, a next-phase seed: a configured workspace and a prompt library built on your documented bookkeeping process.", build: ["A bookkeeping workspace loaded with your payment, collateral and reconciliation SOPs", "A prompt library for payment matching, reconciliation notes and the weekly close", "Your people trained to extend it"] },
+  { name: "Tools & Workspace", story: "Your tools configured for the seat: channels, folders and a named systems owner.", forYou: "your accounting system (QuickBooks and the related setup) needs updating. The work here is updating it or moving to a new one, setting up payment and collateral tracking, and reconciled, balanced accounts ready for the accountant.", build: ["Accounting-system review: update the current setup or move to a new one, decided with Margie", "Tracking of payments due and unpaid, including collateral, set up", "A records package and tax-deadline tracker for the accountant handoff"] },
+  { name: "Access & Security", story: "Least-privilege credentials, clear permissions, and written data-handling rules.", forYou: "the seat works in your books, payments and collateral records. It gets only the access its scope needs, granted and removed by checklist.", build: ["An access checklist done before day one", "Scoped roles in the accounting system and bank access", "Written data-handling rules for financial and client data"] },
+  { name: "Cadence & Scorecard", story: "A KPI scorecard per seat, daily and weekly reporting, and a monthly review with Virtrify.", forYou: "the goal is a weekly reconciliation that closes every week, plus books that stay tax-ready so the accountant can finalize the tax filings and keep current ones on time. We add the scorecard, tax-deadline tracking, and reports to Margie every two days at first.", build: ["Seat scorecard (see The Framework), confirmed with Margie in month one, including the accountant handoff", "The weekly reconciliation, done by the end of each week", "Tax-deadline tracking and a regular handoff cadence with the accountant’s office"] }
+];
+
+var GROUPS = [
+  { name: "Model", start: 0 }, { name: "Framework", start: 7 }, { name: "The Seats", start: 8 },
+  { name: "Process", start: 10 }, { name: "The Build", start: 12 }, { name: "Investment", start: 16 }, { name: "Next", start: 17 }
+];
+
+var SEATS = {};
+SEATS.acct = {
+  dept: "Finance Department",
+  name: "Bookkeeper (bilingual)",
+  tag: "Phase 1 · Core seat",
+  mission: "Brings the books current and tax-ready, reconciles them every week, and tracks every payment that is due and unpaid, including collateral, so Margie sees current numbers and the accountant gets reconciled, balanced books.",
+  tabs: ["Scope of work", "Personality fit", "KPIs", "Tools & systems", "Training", "90-day ramp"],
+  scope: {
+    owns: [
+      "<b>Weekly reconciliation.</b> Reconciles the books every week, so by the end of each week all payments are recorded and the books are done.",
+      "<b>Backlog cleanup.</b> The books are behind. Cleans up the backlog, catches the books up so they are tax-ready, and keeps them current.",
+      "<b>Payments due and unpaid.</b> Payments coming in are accounted for but not yet entered in QuickBooks, and there’s no system today to track payments that are due and unpaid, including collateral. Enters the backlog of received payments, then sets up and maintains tracking of who owes what, when it’s due and what’s late.",
+      "<b>The accounting system.</b> The current accounting system (QuickBooks and the related setup) needs updating. Reviews it with Margie and updates it or moves to a new one.",
+      "<b>Working with Margie.</b> Reports to Margie every two days at first, with a lot of shadowing of Margie early on, to learn how the system was set up.",
+      "<b>Tax-ready books and the accountant handoff.</b> Hands reconciled, balanced accounts to the accountant. Organizes records and supporting documents for tax filings, gets the accountant everything they need to finalize the tax filings, tracks tax deadlines (including estimated-tax and sales-tax deadlines where they apply), and keeps the books current and tax-ready so the delay doesn’t recur. The outside accountant prepares and files."
+    ],
+    notIn: [
+      "Does not file taxes, does not give tax advice, and does not deal with tax authorities. The outside accountant prepares and files.",
+      "Does not set policy on bonds, collateral or the carrier. That stays with Rick and Margie.",
+      "Does not decide on its own to switch accounting systems. That’s decided with Margie.",
+      "Not part of client intake or posting bonds in the office."
+    ],
+    growth: "Growth scope, written in from day one: once the backlog is cleared and the books are tax-ready, the seat keeps the weekly reconciliation, the payment and collateral tracking, and the accountant handoff current."
+  },
+  personality: {
+    headline: "The ideal profile for this seat: a precise, structured bookkeeper who complements Margie",
+    profile: [
+      { trait: "Detail orientation", level: 5, note: "Precise: catches the payment or collateral entry that doesn’t match its client or bond" },
+      { trait: "Conscientiousness", level: 5, note: "Follows the process and closes every week, including on busy weeks" },
+      { trait: "Process ownership", level: 5, note: "Owns the accountant handoff: records organized, deadlines tracked, books tax-ready" },
+      { trait: "Steady pace", level: 4, note: "Patient enough to work a large backlog without letting the current week slip" },
+      { trait: "Comfort with routine", level: 4, note: "Comfortable with routine reconciliation and documentation" },
+      { trait: "Learns the system readily", level: 5, note: "Shadows Margie, then runs the weekly close on its own" }
+    ],
+    bullets: [
+      "Complements Margie: precise, structured, patient, process-following, and comfortable with routine reconciliation and documentation.",
+      "Keeps Margie updated in short summaries, every two days at first.",
+      "Finishes the backlog, gets the accountant what they need, and still closes every week.",
+      "Bilingual, English and Spanish, for a fully bilingual business."
+    ]
+  },
+  kpis: {
+    rows: [
+      { measure: "Weekly reconciliation", target: "Done by the end of each week: all payments recorded, books done", basis: "Goal set at your strategy session" },
+      { measure: "Month-end tax-ready books", target: "Books current and tax-ready at each month-end", basis: "Proposed target, confirmed with Margie and Rick" },
+      { measure: "Accountant document requests", target: "Answered within 2 business days", basis: "Proposed target · the accountant prepares and files" },
+      { measure: "Records for tax filings", target: "All records the accountant needs, delivered by an agreed date", basis: "Date set with Margie, Rick and the accountant · no years assumed" },
+      { measure: "Tax filing close-out", target: "Closed out with the accountant by an agreed target. The accountant prepares and files.", basis: "Target set with Margie, Rick and the accountant · no years assumed" },
+      { measure: "Tax-deadline calendar", target: "Tracked on a shared calendar · zero missed", basis: "Proposed target · estimated-tax and sales-tax deadlines where they apply" },
+      { measure: "Payments due and unpaid", target: "Every payment due tracked, including collateral: who owes what, when, and what’s late, current every week", basis: "No tracking system today" },
+      { measure: "Reports to Margie", target: "Every two days at first", basis: "Reporting rhythm set for the start" }
+    ],
+    rhythm: "Part-time, 20 hours a week on U.S. hours, schedule agreed with Margie. Reports to Margie every two days at first, with heavy shadowing of Margie early on. Scope and KPIs approved on the Blueprint call; baselines measured in week 1. Reviews are based on this tab."
+  },
+  tools: ["QuickBooks: the current accounting system, to be updated or replaced", "Bank and payment records", "Payment and collateral tracking", "Bond records", "Records package for the outside accountant", "Tax-deadline tracking (estimated-tax and sales-tax deadlines where they apply)", "Secure access set up before day one"],
+  training: [
+    "<b>Course 1: US Immigration Bonds (company).</b> Who US Immigration Bonds is, the people, and how a bond’s money moves from intake to cancellation.",
+    "<b>Course 2: Immigration bonds and surety (industry).</b> Client payments, payment plans, collateral received, held and returned, and money moving to and from the carrier.",
+    "<b>Course 3: Bookkeeping for US Immigration Bonds (role).</b> The weekly reconciliation, backlog cleanup, payment and collateral tracking, tax-ready books, the accountant handoff (the accountant prepares and files), tax-deadline tracking, and the accounting-system update."
+  ],
+  trainingNote: "Built with Margie by Virtrify’s onboarding team. Built once, reused for every hire after the first.",
+  plan90: [
+    { phase: "By Day 30", mode: "Learn the book", items: ["Shadow Margie on how the books and the accounting system were set up", "Weekly reconciliation started, with review — done by the end of each week", "Payment and collateral ledger set up", "Confirm with Margie, Rick and the accountant which tax filings are open — no years assumed", "Start the records package; map tax deadlines on a shared calendar", "Accountant document requests answered within 2 business days", "Reports to Margie every two days", "Baselines measured in week 1"], gate: "Weekly close done by the end of each week; the 2-business-day request clock is running." },
+    { phase: "By Day 60", mode: "Run with backup", items: ["Weekly reconciliation run by the seat, done by the end of each week", "Books moving to tax-ready at month-end", "Records the accountant needs for the tax filings delivered toward the agreed date", "Accountant requests still answered within 2 business days", "Tax deadlines on the shared calendar, zero missed", "Accounting system updated, or the move to a new one under way", "SOPs drafted, including the accountant handoff"], gate: "Every week closed for a full month; ledger current; records package on track for the agreed date; zero missed deadlines." },
+    { phase: "By Day 90", mode: "Own it", items: ["Books current and tax-ready at each month-end", "All records the accountant needs for the tax filings delivered by the agreed date", "Tax filings closed out with the accountant by the agreed target — the accountant prepares and files", "Tax deadlines on a shared calendar, zero missed", "Payment and collateral ledger current", "Accounting system updated or moved"], gate: "Month-end books tax-ready; tax filing close-out done with the accountant; zero missed deadlines; the delay doesn’t recur." }
+  ],
+  posting: {
+    title: "Bookkeeper (Bilingual English / Spanish)",
+    overview: "An immigration bond company in South Florida, posting immigration bonds nationwide for over a decade, is hiring a part-time (20 hours a week) bilingual Bookkeeper. You’ll bring the books current and tax-ready, reconcile them every week, enter the backlog of received payments, and set up tracking of every payment that is due and unpaid, including collateral. Reconciled, balanced accounts go to the outside accountant, who prepares and files.",
+    why: "The books are behind. You’ll clean up the backlog, catch the books up so they are tax-ready, get the accountant everything they need to finalize the tax filings, set up payment and collateral tracking, help update or move the accounting system, and keep the books current so the delay doesn’t recur. The outside accountant prepares and files.",
+    sections: [
+      { h: "Weekly reconciliation", items: ["Reconcile the books every week, so by the end of each week all payments are recorded and the books are done", "Match every payment to its client and bond"] },
+      { h: "Backlog cleanup", items: ["Bring the open months current", "Catch the books up so they are tax-ready"] },
+      { h: "Tax-ready books and the accountant handoff", items: ["Hand reconciled, balanced accounts to the accountant", "Organize records and supporting documents for tax filings and get the accountant everything they need to finalize them", "Track tax deadlines, including estimated-tax and sales-tax deadlines where they apply", "Keep the books current and tax-ready so the delay doesn’t recur. The outside accountant prepares and files."] },
+      { h: "Payment and collateral tracking", items: ["Enter the backlog of received payments into QuickBooks", "Set up tracking of payments that are due and unpaid, including collateral: who owes what, when, and what’s late", "Maintain it every week"] },
+      { h: "Accounting system", items: ["Review the current accounting system (QuickBooks and the related setup) with the operations lead", "Update it, or support a move to a new accounting system"] },
+      { h: "Reporting", items: ["Report to the operations lead every two days at first", "Shadow the operations lead early on to learn how the system was set up"] }
+    ],
+    required: ["Fluent written and spoken English and Spanish", "Hands-on QuickBooks experience in reconciliation and cleanup", "Strong attention to detail with high transaction volume", "Available 20 hours a week on U.S. hours"],
+    preferred: ["Experience with payment plans and collateral or trust-account tracking", "Experience assembling records and supporting documents for an outside accountant or CPA", "Experience updating or migrating an accounting system", "Surety, insurance or bond industry experience"],
+    day: ["Morning: record and match the day’s client payments, including collateral", "Late morning: backlog cleanup on the open months", "Afternoon: reconciliation and payment tracking updates", "End of day: note open questions for the operations lead"],
+    week: ["Weekly reconciliation, finished by the end of the week", "Report to the operations lead every two days at first", "Backlog cleanup on the open months, so the books become tax-ready", "Accountant handoff: organize records, track tax deadlines, get the accountant what they need (the accountant prepares and files)", "Accounting-system review with the operations lead"],
+    trainingWeeks: ["Week 1: access, the three courses, shadowing the operations lead", "Week 2: weekly reconciliation started, with review; payment and collateral tracking set up; introduce the accountant handoff", "Week 3: backlog cleanup under way; records organized for tax filings; accounting-system review", "Week 4: every area with review; SOP drafts, including the accountant handoff"],
+    env: ["Remote, part-time, 20 hours a week on U.S. business hours", "Reliable high-speed internet and a backup connection", "A private, quiet workspace; headset and webcam"]
+  }
+};
+
+
+var PHASES = [
+  { label: "Build · Phase One", target: "Phase one · today’s decision", trigger: "Trigger to Launch: the Bookkeeper runs the weekly reconciliation on its own, the backlog is being cleared, and the accountant handoff is in place.",
+    depts: [
+      { name: "Ownership", items: [ { label: "Rick Wolf, owner", solid: true } ] },
+      { name: "Bookkeeping", items: [ { label: "Margie (day to day)", solid: true }, { label: "Bookkeeper (bilingual) · core seat", solid: true } ] },
+      { name: "Office", items: [ { label: "In-office team member", solid: true } ] },
+      { name: "Outside partners", items: [ { label: "Outside accountant", solid: true } ] },
+      { name: "Operating Layer", items: [ { label: "AI / Operating Layer build (next phase)", solid: false } ] }
+    ] },
+  { label: "Launch · Phase Two", target: "Phase two · planned, not today’s decision", trigger: "Trigger to Growth: the books are current and tax-ready every week, and the accountant has what they need to finalize the tax filings.",
+    depts: [
+      { name: "Ownership", items: [ { label: "Rick Wolf, owner", solid: true } ] },
+      { name: "Bookkeeping", items: [ { label: "Margie (day to day)", solid: true }, { label: "Bookkeeper (bilingual)", solid: true } ] },
+      { name: "Office", items: [ { label: "In-office team member", solid: true } ] },
+      { name: "Outside partners", items: [ { label: "Outside accountant", solid: true } ] },
+      { name: "Operating Layer", items: [ { label: "AI / Operating Layer build", solid: false } ] }
+    ] },
+  { label: "Growth · Phase Three", target: "Phase three · planned, not today’s decision", trigger: "",
+    depts: [
+      { name: "Ownership", items: [ { label: "Rick Wolf, owner", solid: true } ] },
+      { name: "Bookkeeping", items: [ { label: "Margie (day to day)", solid: true }, { label: "Bookkeeper (bilingual)", solid: true }, { label: "Updated accounting system", solid: false } ] },
+      { name: "Office", items: [ { label: "In-office team member", solid: true } ] },
+      { name: "Outside partners", items: [ { label: "Outside accountant", solid: true } ] },
+      { name: "Operating Layer", items: [ { label: "AI / Operating Layer build", solid: false } ] }
+    ] }
+];
+
+var INVESTMENT_ROWS = [
+  { label: "Bookkeeper (bilingual): monthly seat rate (core seat)", sub: "Part-time, 20 hours a week, fully loaded · ≈ $17.31–$19.62 / hour at 20 hours a week", value: "$1,500–$1,700 / month" },
+  { label: "AI / Operating Layer build (next phase · seed)", sub: "Billed monthly · next-phase seed, not today’s decision", value: "$4,997 / month for 6 months" },
+  { label: "The 90 Day Onboarding Service: once per team member", sub: "50% off ($475 per team member) when you choose a candidate and decide within 5 business days of the candidates being presented", value: "$950 per team member", hl: true },
+  { label: "The HR Platform Subscription", sub: "Per seat, per month: training, check-ins and account management", value: "$29 / seat / month" }
+];
+
+var NEXT_STEPS = [
+  { step: "Approve the scope of work and KPIs for the Bookkeeper seat (this Blueprint is the scope of work)", owner: "Rick and Margie", when: "Today, on this call" },
+  { step: "Your OK to start the candidate search", owner: "Rick and Margie", when: "Today, on this call" },
+  { step: "Candidate search and pre-vetting start", owner: "Virtrify", when: "Today, right after this call" },
+  { step: "Book your candidate presentation date", owner: "Rick, Margie and Virtrify", when: "Today, on this call · at least 7 days from today" },
+  { step: "Review the SOW: corrections go in before the search gets too far", owner: "Rick and Margie", when: "Before the candidate presentation" },
+  { step: "Hybrid Hiring Leadership Operating Profile™, for leadership fit", owner: "Margie", when: "Complete" },
+  { step: "Meet your matched candidates", owner: "Virtrify presents · Rick and Margie interview", when: "At your candidate presentation" },
+  { step: "Choose your candidate", owner: "Rick and Margie", when: "Within 5 business days of the candidates being presented locks the 50% onboarding rate" },
+  { step: "Start date: The 90-Day Onboarding Service begins", owner: "Virtrify + Margie", when: "Set with you" }
+];
+var state = { idx: 0, scroll: false, seat: "acct", tab: 0, pillar: 0, phase: 0, svc: 0, modal: null };
+function li(arr, st){ return '<ul class="list-clean">' + arr.map(function(i){ return '<li' + (st ? ' style="'+st+'"' : '') + '>' + i + '</li>'; }).join('') + '</ul>'; }
+var T = [];
+
+T[0] = function(){ return '<div class="thought dark" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;">' +
+  '<div class="rule"></div><div class="eyebrow">The Hybrid Hiring Model® · Hybrid Hiring Blueprint for US Immigration Bonds</div>' +
+  '<h1 class="disp" style="font-size:68px;letter-spacing:-0.02em;line-height:1.08;margin:6px 0 0;max-width:1200px;">Books current every week,<br>every payment tracked, and <span style="color:#F36A1D;">owned.</span></h1>' +
+  '<div class="body-text" style="margin-top:24px;font-size:19px;color:#E2E8F0;max-width:1000px;line-height:1.5;">We clean up the backlog, catch the books up so they are tax-ready, and hand your accountant reconciled, balanced books. We also set up tracking of every payment that is due and unpaid, including collateral, reconcile the books every week, update the accounting system and put a clear owner on the books.</div>' +
+  '<div class="body-text" style="margin-top:30px;">Prepared for Rick Wolf and Margie</div>' +
+  '<div class="body-text" style="margin-top:6px;color:#94A3B8;">Friday, December 4, 2026</div></div>'; };
+
+T[1] = function(){ return '<div class="thought"><div class="eyebrow">Context</div><h1 class="disp">What we heard. In your words.</h1>' +
+  '<div style="display:grid;grid-template-columns:1.55fr 1fr;gap:34px;margin-top:20px;align-items:start;"><div>' + li(CONTEXT_POINTS) + '</div>' +
+  '<div style="display:flex;flex-direction:column;gap:20px;">' +
+  '<div class="card"><div class="quote">Taxes are a big mess. That’s a big part of this seat.<small>From your strategy session · December 3, 2026</small></div></div>' +
+  '<div class="card"><div class="quote">By the end of each week, all payments are recorded and the books are done.<small>The weekly reconciliation goal · from your strategy session</small></div></div>' +
+  '</div></div></div>'; };
+
+T[2] = function(){ return '<div class="thought"><div class="eyebrow">Current state</div><h1 class="disp">The books don’t have one owner today.</h1>' +
+  '<div class="body-text" style="max-width:1050px;">The books are behind, there’s no system to track payments that are due and unpaid, and the accounting system needs updating.</div>' +
+  '<div class="orgwrap"><div class="orgnode">Rick Wolf<small>owner</small></div><div class="orgline-v"></div>' +
+  '<div class="orgrow">' +
+  '<div class="orgcol"><div class="orgnode sub">In-office team member<small>clients and bond intake</small></div><div class="orgline-v"></div><div class="orgnode sub" style="font-size:13px;">Client contact<br>and bond posting</div></div>' +
+  '<div class="orgcol"><div class="orgnode" style="background:#F36A1D;">Margie<small>structure and process · day-to-day owner of the seat</small></div><div class="orgline-v"></div><div class="orgnode ghost">Books behind<small>backlog to catch up</small></div></div>' +
+  '<div class="orgcol"><div class="orgnode sub">Outside accountant<small>prepares and files</small></div><div class="orgline-v"></div><div class="orgnode sub" style="font-size:13px;">Waiting on reconciled,<br>balanced books</div></div>' +
+  '</div></div></div>'; };
+
+T[3] = function(){ return '<div class="thought"><div class="eyebrow">Where we can go tomorrow</div>' +
+  '<h1 class="disp">From books that are behind to books that are current every week.</h1>' +
+  '<div class="ladderrow">' + LADDER.map(function(s){ return '<div class="ladderstep" style="height:'+s.h+'px;"><div style="font-weight:800;font-size:14px;font-family:Montserrat,sans-serif;">'+s.label+'</div><div style="font-size:12.5px;margin-top:4px;line-height:1.35;">'+s.caption+'</div></div>'; }).join('') + '</div>' +
+  '<div class="grid3" style="margin-top:28px;">' + SHIFT_ROWS.map(function(r){ return '<div class="card"><div class="body-text" style="color:#64748B;font-size:14px;">'+r.from+'</div><div style="font-size:20px;color:#F36A1D;margin:6px 0;">↓</div><div style="font-weight:700;color:#0F1729;font-size:15.5px;">'+r.to+'</div></div>'; }).join('') + '</div></div>'; };
+
+T[4] = function(){ return '<div class="thought"><div class="eyebrow">The Hybrid Hiring Model®</div><h1 class="disp">The model, applied to US Immigration Bonds.</h1>' +
+  '<div class="body-text" style="max-width:1120px;">Your physical team keeps the client work: bond intake, client contact, and the decisions and carrier relationships Rick owns. A virtual team runs the bookkeeping layer behind it, inside an operating layer, not beside it.</div>' +
+  '<div style="display:flex;flex-direction:column;gap:14px;margin-top:20px;">' +
+  '<div class="card"><div class="smallcaps">Your team today</div><div class="body-text" style="font-size:15px;margin-top:6px;">Rick Wolf, owner · Margie, structure and process · in-office team member · outside accountant</div></div>' +
+  '<div class="card navy" style="border:3px solid #F36A1D;"><div class="smallcaps" style="color:#F79256;">The Virtual Team Operating Layer™</div><div style="margin-top:8px;"><span class="pill">Bookkeeping SOPs</span><span class="pill">Payment and collateral tracking</span><span class="pill">Weekly reconciliation</span><span class="pill">KPI scorecard</span><span class="pill">Accounting-system setup</span><span class="pill">Access checklist</span></div></div>' +
+  '<div class="card" style="max-width:640px;"><div class="smallcaps">Core seat · Finance</div><h3 class="disp" style="margin-top:6px;">Bookkeeper (bilingual)</h3><div class="body-text" style="font-size:14px;">Weekly reconciliation, backlog cleanup, tax-ready books and the accountant handoff, payment and collateral tracking, and the accounting-system update.</div></div>' +
+  '</div></div>'; };
+
+T[5] = function(){ var p = PHASES[state.phase]; return '<div class="thought"><div class="eyebrow">The full build-out</div><h1 class="disp">The road, in three phases.</h1>' +
+  '<div class="tabbar" style="margin-top:14px;">' + PHASES.map(function(ph,i){ return '<button class="tabbtn'+(i===state.phase?' active':'')+'" data-act="phase" data-i="'+i+'">'+ph.label+'</button>'; }).join('') + '</div>' +
+  '<div class="smallcaps" style="margin-bottom:12px;">'+p.target+'</div>' +
+  '<div class="grid5">' + p.depts.map(function(d){ return '<div class="deptbox"><div class="smallcaps" style="margin-bottom:8px;color:#0F1729;">'+d.name+'</div>' + d.items.map(function(it){ return '<div class="deptitem '+(it.solid?'solid':'dashed')+'">'+it.label+'</div>'; }).join('') + '</div>'; }).join('') + '</div>' +
+  (p.trigger ? '<div class="body-text" style="margin-top:16px;font-style:italic;">'+p.trigger+'</div>' : '') +
+  '<div class="note">Solid = in place or placed. Dashed = planned. Departments only grow; nothing from phase one goes away. Targets and triggers are set together. Phases two and three are not part of today’s decision.</div></div>'; };
+
+T[6] = function(){ return '<div class="thought dark" style="display:flex;align-items:center;justify-content:center;"><div style="max-width:1040px;">' +
+  '<h1 class="disp" style="text-align:center;">Books that are current every week, with one owner.</h1>' +
+  '<div class="grid2" style="margin-top:30px;">' +
+  '<div class="card"><h3 class="disp">What it becomes</h3><div class="body-text">Books reconciled every week, a backlog cleaned up, books that are tax-ready, and every payment due tracked, including collateral. Margie sees current numbers, and the accountant gets reconciled, balanced books.</div></div>' +
+  '<div class="card"><h3 class="disp">What makes it possible</h3><div class="body-text">A weekly reconciliation rhythm, tracking of payments due and unpaid, tax-deadline tracking, payment and collateral tracking, an updated accounting system, SOPs built from Margie’s framework, and a bilingual team member who owns the books.</div></div></div>' +
+  '<div style="text-align:center;margin-top:34px;font-family:Montserrat,sans-serif;font-weight:700;font-size:24px;color:#F79256;">Books current every week. Tax-ready. Every payment tracked.</div></div></div>'; };
+
+T[7] = function(){ var s = SEATS.acct, t = state.tab, body = '';
+  if (t === 0) body = '<div class="grid2" style="grid-template-columns:1.5fr 1fr;"><div><div class="smallcaps">What they own</div>' + li(s.scope.owns, 'font-size:'+(s.scope.owns.length>6?'12.5':'13.5')+'px;padding:'+(s.scope.owns.length>6?'4':'6')+'px 0 '+(s.scope.owns.length>6?'4':'6')+'px 22px;line-height:1.38;') + '</div>' +
+    '<div><div class="smallcaps">Not in this seat</div>' + li(s.scope.notIn, 'font-size:13.5px;') + '<div class="card" style="margin-top:12px;padding:14px;background:#FDF4EE;border-color:#F8D3BC;"><div style="font-size:13px;color:#0F1729;font-weight:600;line-height:1.45;">'+s.scope.growth+'</div></div>' +
+    '<button class="togglebtn orange" style="margin-top:14px;" data-act="modal">View the full job posting</button></div></div>';
+    if (t === 1) body = '<h3 class="disp" style="font-size:18px;">'+s.personality.headline+'</h3><div class="grid2" style="margin-top:6px;grid-template-columns:1.15fr 1fr;gap:20px;"><div>' +
+    s.personality.profile.map(function(pr){ return '<div style="margin-bottom:8px;"><div style="display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:#0F1729;"><span>'+pr.trait+'</span><span style="color:#C2500F;font-weight:700;">'+(pr.level===5?'Very high':'High')+'</span></div><div style="background:#ECEAE5;border-radius:100px;margin-top:3px;height:7px;"><div style="background:#F36A1D;border-radius:100px;height:7px;width:'+(pr.level*20)+'%;"></div></div><div style="font-size:12px;color:#475569;margin-top:2px;">'+pr.note+'</div></div>'; }).join('') + '</div>' +
+    '<div><div class="smallcaps">Behavioral matching</div>' +
+    '<div class="card" style="padding:12px 14px;"><div style="font-weight:700;color:#0F1729;font-size:14px;">Margie · Maverick</div><div style="font-size:12.5px;color:#334155;line-height:1.45;margin-top:4px;">Driven, big-picture, fast-moving, informal, idea-led. Low formality and patience: detail, follow-through and structure are not where she wants to spend her time.</div></div>' +
+    '<div class="smallcaps" style="margin-top:10px;">Why this fits your problem</div>' + li(s.personality.bullets, 'font-size:12.5px;padding:4px 0 4px 20px;') +
+    '<div class="card" style="margin-top:8px;padding:12px 14px;"><div style="font-size:12.5px;color:#334155;line-height:1.45;"><b>How we match.</b> Candidates are assessed against this seat profile and against Margie’s Hybrid Hiring Leadership Operating Profile™ result for behavioral matching. Then you interview the shortlist.</div></div></div></div>';
+if (t === 2) body = '<table class="table-clean" style="font-size:12px;"><tr><th style="padding:5px 12px;">Measure</th><th style="width:360px;padding:5px 12px;">Target</th><th style="width:300px;padding:5px 12px;">Benchmark basis</th></tr>' + s.kpis.rows.map(function(r){ return '<tr><td style="padding:3px 12px;line-height:1.28;">'+r.measure+'</td><td style="padding:3px 12px;font-weight:700;color:#0F1729;line-height:1.28;">'+r.target+'</td><td style="padding:3px 12px;color:#64748B;font-size:11px;line-height:1.28;">'+r.basis+'</td></tr>'; }).join('') + '</table>' +
+    '<div class="strip" style="margin-top:8px;font-size:12.5px;padding:8px 16px;">'+s.kpis.rhythm+'</div>';
+  if (t === 3) { var h = Math.ceil(s.tools.length/2); body = '<div class="grid2"><div>' + li(s.tools.slice(0,h)) + '</div><div>' + li(s.tools.slice(h)) + '</div></div>'; }
+  if (t === 4) body = '<div class="grid3">' + s.training.map(function(c,i){ return '<div class="card"><div class="stepnum">'+(i+1)+'</div><div class="body-text" style="font-size:14.5px;">'+c+'</div></div>'; }).join('') + '</div><div class="note" style="font-size:13px;">Always in this order: company, industry, role. '+s.trainingNote+'</div>';
+  if (t === 5) body = '<div class="grid3">' + s.plan90.map(function(p){ return '<div class="card" style="padding:18px;"><div class="smallcaps">'+p.phase+'</div><h3 class="disp" style="font-size:17px;margin-top:4px;">'+p.mode+'</h3>' + li(p.items, 'font-size:13px;padding:5px 0 5px 20px;') + '<div style="font-size:12.5px;font-weight:600;color:#C2500F;margin-top:8px;line-height:1.4;">Gate: '+p.gate+'</div></div>'; }).join('') + '</div><div class="note">Gates matter more than dates. A gate not cleared is our problem to fix.</div>';
+  if (t === 6 && s.agents) body = '<div class="grid3">' + s.agents.map(function(a){ return '<div class="card"><div class="smallcaps" style="color:#0F1729;">'+a.dept+'</div>' + li(a.items, 'font-size:13.5px;') + '</div>'; }).join('') + '</div><div class="note">Typical first pieces of your next-phase build, designed with Margie and your team.</div>';
+  return '<div class="thought" style="padding-top:30px;"><div class="eyebrow">The framework · '+s.dept+'</div>' +
+  '<div style="display:flex;align-items:center;gap:14px;"><h1 class="disp" style="font-size:32px;margin:0;">'+s.name+'</h1><span class="pill">'+s.tag+'</span></div>' +
+  '<div class="body-text" style="margin-top:6px;font-weight:600;color:#0F1729;">'+s.mission+'</div>' +
+  '<div class="tabbar" style="margin:12px 0 10px;">' + s.tabs.map(function(tb,i){ return '<button class="tabbtn'+(i===t?' active':'')+'" data-act="tab" data-i="'+i+'">'+tb+'</button>'; }).join('') + '</div>' + body + '</div>'; };
+
+var SVC = [
+  { name: "The 90-Day Onboarding Service", body: '<div class="grid2"><div><div class="smallcaps">Virtrify, done for you</div>' + li(["<b>Day One Readiness.</b> Trainings your team member completes before day one.","<b>Orientation &amp; Setup.</b> The first two weeks, where KPIs are set and SOPs are started.","<b>30 / 60 / 90.</b> Check-ins with your account manager and talent success coordinator, each with a clear agenda, while your team member follows a 30-60-90 day plan."]) + '</div><div><div class="smallcaps">Your foundation, led by Margie plus a mentor</div>' + li(["<b>Month 1:</b> Orientation","<b>Month 2:</b> Integration","<b>Month 3:</b> Performance Independence","A Before Day 1 checklist for the leader"]) + '</div></div><div class="card" style="margin-top:16px;max-width:900px;"><b>The 90 Day Onboarding Service: $950, once per team member.</b> 50% off ($475) when you choose a candidate and decide within 5 business days of the candidates being presented.</div><div class="note">The 90-Day Onboarding Service is how your team member integrates. It is not a guarantee.</div>' },
+  { name: "Client Success management", body: '<div class="body-text" style="max-width:1000px;">Included in the seat rate. A named Virtrify manager is accountable for whether the placement works: monthly written follow-ups, a first responder when something’s off, tracked improvement plans, end-to-end replacement, and an annual raise conversation.</div><div class="card" style="margin-top:16px;max-width:900px;"><b>Team Optimization Sessions</b> with you at day 30, 60 and 90, then quarterly.</div>' },
+  { name: "Talent Success management", body: '<div class="body-text" style="max-width:1000px;">Included. The retention half: structured 1:1s, a five-point check-in, career paths, churn prevention and AI Academy access, with the same Team Optimization Sessions held with your team member.</div><div class="card" style="margin-top:16px;max-width:900px;">Runs on <b>The HR Platform Subscription: $29 per seat per month.</b> One platform, everything behind your person, for about a dollar a day.</div>' }
+];
+T[8] = function(){ var v = SVC[state.svc]; return '<div class="thought"><div class="eyebrow">What comes with it</div><h1 class="disp">Every seat comes fully managed.</h1>' +
+  '<div class="tabbar" style="margin-top:16px;">' + SVC.map(function(x,i){ return '<button class="tabbtn'+(i===state.svc?' active':'')+'" data-act="svc" data-i="'+i+'">'+x.name+'</button>'; }).join('') + '</div>' + v.body + '</div>'; };
+
+T[9] = function(){ return '<div class="thought"><div class="eyebrow">The seat</div><h1 class="disp">Your seat, priced clean.</h1>' +
+  '<div style="margin-top:16px;max-width:640px;">' +
+  '<div class="seatcard"><div class="smallcaps" style="color:#F79256;">Bookkeeper (bilingual) · Core seat</div>' +
+  '<div style="font-size:34px;font-weight:800;font-family:Montserrat,sans-serif;margin:8px 0 2px;">$1,500–$1,700 / month</div>' +
+  '<div class="body-text" style="color:#CBD5E1;font-size:14.5px;">≈ $17.31–$19.62 / hour · part-time, 20 hours a week, fully loaded</div>' +
+  '<div style="border-top:1px solid #263248;margin-top:14px;padding-top:14px;font-size:14px;line-height:1.55;color:#CBD5E1;">Miami comparison for 20 hours a week: bookkeeping and accounting clerks earn a median of about $2,095 / month in base pay at half time, about $2,620–$2,830 / month with a standard 25–35% load.<br><b style="color:#F79256;">Through Virtrify: $1,500–$1,700 / month.</b></div></div></div>' +
+  '<div class="trust"><span>5.0 with 130+ Google reviews</span><span>BBB A+ Accredited</span><span>Certified Minority Business Enterprise (FSMSDC)</span><span>2026 Inc. 5000 honoree</span><span>600+ placed</span></div>' +
+  '<div class="note">Miami comparison: U.S. Bureau of Labor Statistics, OEWS May 2025, Miami–Fort Lauderdale–West Palm Beach, median wages (bookkeeping, accounting and auditing clerks). Hourly figures assume 20 hours a week (about 86.7 hours a month); the Miami figure is the full-time median halved.</div></div>'; };
+T[10] = function(){ var steps = [
+  ["Approve the seat", "Today, on this call: the Bookkeeper’s scope and KPIs (this Blueprint is the scope of work)."],
+  ["Start the search", "With your OK, we start the candidate search today, right after this call."],
+  ["Book your candidate presentation", "Today, on this call, at least 7 days from today. Moved up if candidates are ready sooner."],
+  ["Leadership profile", "Margie has taken the Hybrid Hiring Leadership Operating Profile™. Candidates are matched against her result."],
+  ["Recruit and pre-vet", "Candidates assessed against the approved scope, KPIs and seat profile, plus leadership fit."],
+  ["Meet your matched candidates", "Matched candidates in 7–14 days. You interview the shortlist and choose."],
+  ["Decide", "Choose within 5 business days of the candidates being presented: onboarding is 50% off."],
+  ["Start", "The 90-Day Onboarding Service begins. Start date set with you."]
+];
+  return '<div class="thought"><div class="eyebrow">How we find your people</div><h1 class="disp">Approved today. Search starts today.</h1>' +
+  '<div class="grid4" style="margin-top:18px;gap:16px;">' + steps.map(function(s,i){ return '<div class="card" style="padding:18px;"><div class="stepnum">'+(i+1)+'</div><h3 class="disp" style="font-size:16.5px;margin-top:8px;">'+s[0]+'</h3><div class="body-text" style="font-size:13.5px;">'+s[1]+'</div></div>'; }).join('') + '</div>' +
+  '<div class="strip" style="margin-top:20px;">We use behavioral matching against Margie’s leadership profile and assess the candidates we present, then you interview the shortlist. Your investment starts when your team member does.</div></div>'; };
+
+T[11] = function(){ var stages = [
+  ["Before day one", "Day One Readiness", "Your team member completes the pre-start trainings. Margie works through the Before Day 1 checklist: access, folders, the accounting system."],
+  ["Weeks 1–2", "Orientation & Setup", "KPIs are set and SOPs are started. The three courses begin: US Immigration Bonds, the industry, then the role."],
+  ["Days 30 · 60 · 90", "Check-ins", "Your account manager and talent success coordinator run each check-in with a clear agenda, against the seat's 30-60-90 day plan."],
+  ["Month 3", "Performance Independence", "The seat runs on its own SOPs and scorecard. Margie reviews; she doesn’t rebuild."]
+];
+  return '<div class="thought"><div class="eyebrow">After you say yes</div><h1 class="disp">The 90-Day Onboarding Service.</h1>' +
+  '<div class="body-text" style="max-width:1080px;">How a new team member becomes part of US Immigration Bonds, step by step. Month 1 Orientation, Month 2 Integration, Month 3 Performance Independence, led by Margie with a mentor.</div>' +
+  '<div class="grid4" style="margin-top:22px;">' + stages.map(function(s,i){ return '<div class="card" style="padding:20px;border-top:4px solid '+(i===3?'#0F1729':'#F36A1D')+';"><div class="smallcaps">'+s[0]+'</div><h3 class="disp" style="font-size:18px;margin-top:6px;">'+s[1]+'</h3><div class="body-text" style="font-size:14px;">'+s[2]+'</div></div>'; }).join('') + '</div>' +
+  '<div class="note">The 90-Day Onboarding Service is how your team member integrates. It is not a guarantee. Placements are covered by the 14-Day Right-Fit Guarantee™.</div></div>'; };
+
+T[12] = function(){ var miss = GAP_ROWS.filter(function(r){return r.grade==="Missing";}).length, half = GAP_ROWS.filter(function(r){return r.grade==="Half-built";}).length, stand = GAP_ROWS.length-miss-half;
+  return '<div class="thought" style="padding-top:30px;"><div class="eyebrow">Gap analysis</div><h1 class="disp" style="font-size:32px;">What’s standing, what’s half-built, what’s missing.</h1>' +
+  '<div style="display:flex;gap:10px;margin:4px 0 10px;"><span class="badge Missing">'+miss+' missing</span><span class="badge Half-built">'+half+' half-built</span><span class="badge Standing">'+stand+' standing</span><span style="font-size:13px;color:#64748B;align-self:center;">'+(miss+half)+' of '+GAP_ROWS.length+' need work before or during the first 90 days.</span></div>' +
+  '<table class="table-clean" style="font-size:13px;"><tr><th style="width:250px;">Component</th><th style="width:230px;">Pillar</th><th style="width:110px;">Status</th><th>What we heard</th></tr>' +
+  GAP_ROWS.map(function(r){ return '<tr><td style="padding:5px 12px;font-weight:600;">'+r.component+'</td><td style="padding:5px 12px;">'+r.pillar+'</td><td style="padding:5px 12px;"><span class="badge '+r.grade+'">'+r.grade+'</span></td><td style="padding:5px 12px;line-height:1.35;">'+r.note+'</td></tr>'; }).join('') + '</table></div>'; };
+
+T[13] = function(){ var p = PILLARS[state.pillar], st = pillarStatus(p.name);
+  return '<div class="thought"><div class="eyebrow">The Virtual Team Operating Layer™</div><h1 class="disp">Six pillars every seat stands on.</h1>' +
+  '<div class="tabbar" style="margin-top:14px;flex-wrap:wrap;">' + PILLARS.map(function(x,i){ return '<button class="tabbtn'+(i===state.pillar?' active':'')+'" data-act="pillar" data-i="'+i+'">'+x.name+'</button>'; }).join('') + '</div>' +
+  '<div class="grid2" style="grid-template-columns:1fr 1fr;margin-top:6px;"><div><div style="display:flex;align-items:center;gap:12px;"><h2 class="disp" style="margin:0;font-size:28px;">'+p.name+'</h2><span class="badge '+st+'">'+st+'</span></div>' +
+  '<div class="body-text" style="margin-top:12px;">'+p.story+'</div><div class="card" style="margin-top:16px;"><div class="body-text" style="margin:0;"><b>For US Immigration Bonds, this pillar is:</b> '+p.forYou+'</div></div></div>' +
+  '<div><div class="smallcaps">What we put in place</div>' + li(p.build) + '</div></div>' +
+  '<div class="note">Status comes straight from the gap analysis. We build the shelf; what fills it stays yours.</div></div>'; };
+
+T[14] = function(){
+  var phases = [
+    ["1", "Foundation", "Access & security, tools and workspace, the cadence and scorecard, set on the stack you already run."],
+    ["2", "Containers before content", "The SOP library, the Academy shell, and payment and collateral tracking set up."],
+    ["3", "Content in and tuned", "Your team loads the content with us; we tune it until it runs."]
+  ];
+  return '<div class="thought" style="padding-top:34px;"><div class="eyebrow">Implementation · AI / Operating Layer build</div><h1 class="disp" style="font-size:34px;">We install the way Virtrify runs its own virtual team.</h1>' +
+  '<div style="display:grid;grid-template-columns:390px 1fr;gap:22px;margin-top:16px;">' +
+  '<div class="seatcard" style="display:flex;flex-direction:column;justify-content:center;"><div class="smallcaps" style="color:#F79256;">AI / Operating Layer build · Next phase</div>' +
+  '<div style="font-size:42px;font-weight:800;font-family:Montserrat,sans-serif;margin:10px 0 4px;white-space:nowrap;">$4,997/month</div>' +
+  '<div style="font-size:16px;color:#E2E8F0;font-weight:600;">For 6 months · billed monthly · seed</div>' +
+  '<div style="border-top:1px solid #263248;margin-top:16px;padding-top:14px;font-size:17px;font-weight:700;color:#F79256;line-height:1.4;">A dedicated build team, for less than one U.S. hire.</div></div>' +
+  '<div style="display:flex;flex-direction:column;gap:12px;">' +
+  '<div class="card" style="padding:16px 18px;"><div class="smallcaps">A focused build on what you already have</div><div style="font-size:14px;color:#334155;margin-top:6px;line-height:1.5;">You already have an accounting system and a bookkeeping framework Margie built. It needs updating, and payments and collateral aren’t tracked today. The build fills those gaps around the bookkeeper seat so it works inside one operating layer.</div></div>' +
+  '<div class="card" style="padding:16px 18px;"><div class="smallcaps">Your build team</div><div style="font-size:14px;color:#334155;margin-top:6px;line-height:1.5;">Virtrify’s build specialists install it, working with Margie and Rick on a clear plan and gates.</div></div>' +
+  '</div></div>' +
+  '<div class="smallcaps" style="margin:18px 0 8px;">Phased by dependency, not calendar</div>' +
+  '<div class="grid3" style="gap:12px;">' + phases.map(function(p){ return '<div class="card" style="padding:14px 16px;border-top:4px solid #F36A1D;"><div style="display:flex;align-items:center;gap:10px;"><div class="stepnum" style="margin:0;">'+p[0]+'</div><h3 class="disp" style="font-size:15.5px;margin:0;">'+p[1]+'</h3></div><div style="font-size:13px;color:#475569;margin-top:6px;line-height:1.4;">'+p[2]+'</div></div>'; }).join('') + '</div>' +
+  '<div class="strip" style="margin-top:14px;">A next-phase seed, not today’s decision. The build team installs it; your bookkeeper runs it day to day.</div>' +
+  '<div class="note">The 14-Day Right-Fit Guarantee™ covers placements only. There is no guarantee on the build itself.</div></div>'; };
+
+T[15] = function(){ return '<div class="thought dark" style="display:flex;align-items:center;justify-content:center;"><div style="max-width:1060px;text-align:center;">' +
+  '<div class="eyebrow">What stays yours</div><h1 class="disp">We build the shelf; what fills it stays yours.</h1>' +
+  '<div class="grid3" style="margin-top:30px;text-align:left;">' +
+  '<div class="card"><h3 class="disp">Your SOPs</h3><div class="body-text" style="font-size:14.5px;">Written in your folders, approved by Margie. They stay with US Immigration Bonds.</div></div>' +
+  '<div class="card"><h3 class="disp">Your AI environment</h3><div class="body-text" style="font-size:14.5px;">Your company AI workspace, prompts and automations. Accounts owned by US Immigration Bonds.</div></div>' +
+  '<div class="card"><h3 class="disp">Your courses</h3><div class="body-text" style="font-size:14.5px;">Built once and reused for every hire after the first.</div></div></div>' +
+  '<div class="body-text" style="margin-top:28px;color:#CBD5E1;">The Partner Program is a road, not a transaction.</div></div></div>'; };
+
+T[16] = function(){ return '<div class="thought" style="padding-top:34px;"><div class="eyebrow">Investment</div><h1 class="disp" style="font-size:34px;">Total investment, line by line.</h1>' +
+  '<table class="table-clean" style="margin-top:10px;"><tr><th>Line</th><th style="width:360px;text-align:right;">Investment</th></tr>' +
+  INVESTMENT_ROWS.map(function(r){ return '<tr><td style="padding:10px 16px;"><div style="font-weight:600;color:#0F1729;">'+r.label+'</div><div style="font-size:12.5px;margin-top:2px;'+(r.hl?'color:#C2500F;font-weight:700;':'color:#64748B;')+'">'+r.sub+'</div></td><td style="padding:10px 16px;text-align:right;font-weight:800;font-family:Montserrat,sans-serif;font-size:18px;color:#0F1729;white-space:nowrap;">'+r.value+'</td></tr>'; }).join('') + '</table>' +
+  '<div class="strip" style="margin-top:14px;">Your investment starts when your team member does. Thirty days’ notice on the seat. 14-Day Right-Fit Guarantee™ on every placement.</div>' +
+  '<div class="note">Seat rates are monthly, part-time (20 hours a week) and fully loaded; final rates are confirmed after pre-vetting. The guarantee covers placements, not the build.</div></div>'; };
+
+T[17] = function(){ return '<div class="thought"><div class="eyebrow">Next steps</div><h1 class="disp">Approve today, and the search starts today.</h1>' +
+  '<table class="table-clean" style="margin-top:14px;"><tr><th style="width:56px;">#</th><th>Step</th><th style="width:300px;">Owner</th><th style="width:290px;">When</th></tr>' +
+  NEXT_STEPS.map(function(r,i){ return '<tr><td style="padding:8px 14px;font-weight:800;color:#F36A1D;">'+(i+1)+'</td><td style="padding:8px 14px;font-weight:600;">'+r.step+'</td><td style="padding:8px 14px;">'+r.owner+'</td><td style="padding:8px 14px;">'+r.when+'</td></tr>'; }).join('') + '</table></div>'; };
+
+T[18] = function(){ return '<div class="thought dark" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;">' +
+  '<div class="rule"></div><h1 class="disp" style="font-size:54px;max-width:1100px;">Every process owned.<br>Every handoff clear.</h1>' +
+  '<div class="body-text" style="margin-top:18px;font-size:20px;color:#F79256;font-weight:600;">Books current every week.</div><div class="body-text" style="margin-top:22px;font-size:19px;color:#FFFFFF;font-weight:600;">Do this seat and these KPIs match what you need? Then we start the search today.</div><div class="body-text" style="margin-top:16px;font-size:17px;color:#E2E8F0;">Zaur Akhmedov · Senior Business Development Executive · zaur@virtrify.com</div>' +
+  '<div class="trust" style="justify-content:center;margin-top:30px;"><span>14-Day Right-Fit Guarantee™</span><span>Your investment starts when your team member does</span><span>Meet your matched candidates at your candidate presentation</span></div></div>'; };
+function modalHTML(){ var p = SEATS.acct.posting;
+  function sec(h, arr){ if (!arr || !arr.length) return ''; return '<h3 class="disp" style="font-size:17px;margin:16px 0 6px;">'+h+'</h3>' + li(arr, 'font-size:14px;padding:4px 0 4px 20px;'); }
+  return '<div class="modal-overlay" data-act="closemodal"><div class="modal" onclick="event.stopPropagation()"><button class="closebtn" data-act="closemodal">×</button>' +
+  '<div class="smallcaps">Job posting · full Scope of Work</div><h2 class="disp" style="margin-top:6px;">'+p.title+'</h2>' +
+  '<div class="body-text" style="font-size:14.5px;">'+p.overview+'</div><div class="body-text" style="font-size:14.5px;"><b>Why this role:</b> '+p.why+'</div>' +
+  p.sections.map(function(s){ return sec(s.h, s.items); }).join('') +
+  sec('Required', p.required) + sec('Preferred', p.preferred) + sec('A typical day', p.day) + sec('A typical week', p.week) + sec('Your first four weeks', p.trainingWeeks) + sec('Work environment', p.env) + '</div></div>'; }
+
+function groupOf(i){ var g = 0; GROUPS.forEach(function(x,k){ if (i >= x.start) g = k; }); return g; }
+function render(){
+  var stage = document.getElementById('stage');
+  if (state.scroll) { var h = ''; for (var i=0;i<T.length;i++) h += T[i](); stage.innerHTML = h; stage.classList.add('scroll'); }
+  else { stage.classList.remove('scroll'); stage.innerHTML = T[state.idx](); }
+  var g = groupOf(state.idx);
+  document.getElementById('groupnav').innerHTML = GROUPS.map(function(x,k){ return '<button class="groupbtn'+(k===g?' active':'')+'" data-act="group" data-i="'+x.start+'">'+x.name+'</button>'; }).join('');
+  document.getElementById('counter').textContent = 'Thought ' + String(state.idx+1).padStart(2,'0') + ' of ' + T.length;
+  document.getElementById('progressfill').style.width = ((state.idx+1)/T.length*100) + '%';
+  document.getElementById('prevbtn').style.visibility = state.idx===0 || state.scroll ? 'hidden' : 'visible';
+  document.getElementById('nextbtn').style.visibility = state.idx===T.length-1 || state.scroll ? 'hidden' : 'visible';
+  document.getElementById('togglebtn').textContent = state.scroll ? 'Back to click-through' : 'View as full page';
+  document.getElementById('modalroot').innerHTML = state.modal ? modalHTML() : '';
+}
+function go(i){ if (i<0||i>=T.length) return; state.idx = i; state.modal = null; render(); }
+document.addEventListener('click', function(e){
+  var b = e.target.closest('[data-act]'); if (!b) return; var a = b.getAttribute('data-act'), i = parseInt(b.getAttribute('data-i'),10);
+  if (a==='group') go(i);
+  else if (a==='tab') { state.tab = i; render(); }
+  else if (a==='seat') { state.seat = b.getAttribute('data-k'); if (state.tab >= SEATS[state.seat].tabs.length) state.tab = 0; render(); }
+  else if (a==='phase') { state.phase = i; render(); }
+  else if (a==='svc') { state.svc = i; render(); }
+  else if (a==='pillar') { state.pillar = i; render(); }
+  else if (a==='modal') { state.modal = true; render(); }
+  else if (a==='closemodal') { state.modal = null; render(); }
+});
+document.getElementById('prevbtn').onclick = function(){ go(state.idx-1); };
+document.getElementById('nextbtn').onclick = function(){ go(state.idx+1); };
+document.getElementById('togglebtn').onclick = function(){ state.scroll = !state.scroll; render(); window.scrollTo(0,0); fit(); };
+document.addEventListener('keydown', function(e){
+  if (e.key==='Escape' && state.modal) { state.modal = null; render(); return; }
+  if (state.scroll || state.modal) return;
+  if (e.key==='ArrowRight' || e.key==='PageDown' || e.key===' ') { e.preventDefault(); go(state.idx+1); }
+  if (e.key==='ArrowLeft' || e.key==='PageUp') { e.preventDefault(); go(state.idx-1); }
+});
+var tx = null;
+document.addEventListener('touchstart', function(e){ tx = e.touches[0].clientX; }, {passive:true});
+document.addEventListener('touchend', function(e){ if (tx===null || state.scroll || state.modal) return; var dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 60) go(state.idx + (dx<0?1:-1)); tx = null; });
+function fit(){ var f = document.querySelector('.frame');
+  if (document.body.classList.contains('pdf')) { f.style.transform = 'none'; return; }
+  var s = Math.min(window.innerWidth/1440, window.innerHeight/900); f.style.transform = 'scale('+s+')'; }
+window.addEventListener('resize', fit);
+window.__setState = function(o){ for (var k in o) state[k] = o[k]; render(); fit(); };
+if (/[?&]pdf=1/.test(location.search)) document.body.classList.add('pdf');
+render(); fit();
+</script>
+</body>
+</html>
